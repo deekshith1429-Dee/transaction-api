@@ -1,0 +1,86 @@
+[
+  {
+    "transactionId": "S1001",
+    "referenceId": "REF-2026-001",
+    "amount": 125.50,
+    "status": "PENDING",
+    "type": "DEBIT"
+  },
+  {
+    "transactionId": "S1002",
+    "referenceId": "REF-2026-002",
+    "amount": 450.00,
+    "status": "PENDING",
+    "type": "CREDIT"
+  },
+  {
+    "transactionId": "S1003",
+    "referenceId": "REF-2026-003",
+    "amount": 39.99,
+    "status": "COMPLETED",
+    "type": "DEBIT"
+  },
+  {
+    "transactionId": "S1004",
+    "referenceId": "REF-2026-004",
+    "amount": 88.75,
+    "status": "FAILED",
+    "type": "DEBIT"
+  },
+  {
+    "transactionId": "A2001",
+    "referenceId": "REF-2026-005",
+    "amount": 1020.00,
+    "status": "PENDING",
+    "type": "CREDIT"
+  },
+  {
+    "transactionId": "B3001",
+    "referenceId": "REF-2026-006",
+    "amount": 215.10,
+    "status": "PENDING",
+    "type": "DEBIT"
+  },
+  {
+    "transactionId": "S1005",
+    "referenceId": "REF-2026-007",
+    "amount": 760.40,
+    "status": "PENDING",
+    "type": "DEBIT"
+  },
+  {
+    "transactionId": "T4001",
+    "referenceId": "REF-2026-008",
+    "amount": 64.20,
+    "status": "COMPLETED",
+    "type": "CREDIT"
+  },
+  {
+    "transactionId": "S1006",
+    "referenceId": "REF-2026-009",
+    "amount": 18.30,
+    "status": "PENDING",
+    "type": "CREDIT"
+  },
+  {
+    "transactionId": "C5001",
+    "referenceId": "REF-2026-010",
+    "amount": 300.00,
+    "status": "FAILED",
+    "type": "DEBIT"
+  },
+  {
+    "transactionId": "S1007",
+    "referenceId": "REF-2026-011",
+    "amount": 999.95,
+    "status": "COMPLETED",
+    "type": "CREDIT"
+  },
+  {
+    "transactionId": "D6001",
+    "referenceId": "REF-2026-012",
+    "amount": 12.49,
+    "status": "PENDING",
+    "type": "DEBIT"
+  }
+]
